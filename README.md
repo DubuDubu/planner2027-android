@@ -19,9 +19,9 @@
 - **올해 (`YearScreen`)**: 2027 월간 달력, 디데이, 올해 목표, `2027 꼭 할 일 10`, `소중한 사람들`(메모 내 날짜 자동 디데이 연동 + 연락 경과일 추적), 월별 8과목 `생활 성적표`(`수/우/미/양/가` 손글씨 스탬프), `기분 365칸` 픽셀 그리드
 - **기기 간 오프라인 이전**: 전체 상태를 UTF-8 JSON Base64 코드로 내보내기 / 붙여넣기 (`v: 1` 포맷)
 
-## 바로 설치하기 (Android APK)
+## 바로 설치하기 (Android APK · 1.4MB)
 
-Android 기기(Android 8.0 / API 26 이상)에서 [Releases](https://github.com/DubuDubu/planner2027-android/releases) 페이지의 최신 `planner2027-v1.0.0.apk` 파일을 내려받아 바로 설치할 수 있습니다.
+Android 기기(Android 8.0 / API 26 이상)에서 [**planner2027-v1.0.0.apk 바로 다운로드**](https://github.com/DubuDubu/planner2027-android/raw/main/releases/planner2027-v1.0.0.apk) 링크를 누르면 1.4MB 설치 파일을 내려받아 즉시 설치할 수 있습니다.
 
 ## 로컬 빌드 방법
 
